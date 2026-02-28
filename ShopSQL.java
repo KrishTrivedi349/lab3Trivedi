@@ -36,7 +36,7 @@ public class ShopSQL {
             }
 
             // Delete
-            deleteCustomer(connection, 1);
+           // deleteCustomer(connection, 1);
 
         } catch (SQLException e) {
             e.printStackTrace();
